@@ -1,43 +1,88 @@
 # Plume
 
-Dictée vocale pour Windows. Maintiens une touche, parle, relâche : le texte s'écrit là où se trouve ton
-curseur, dans n'importe quelle application (Discord, Chrome, Word, jeux…).
+**Dictée vocale pour Windows, 100 % sur ton PC.**
 
-La transcription tourne **entièrement sur ton PC** (NVIDIA Canary 1B v2 et Parakeet v3) : ta voix ne part
-jamais sur internet, pas de compte, pas d'abonnement.
+Maintiens une touche, parle, relâche : le texte s'écrit là où se trouve ton curseur, dans n'importe quelle
+application (Discord, Chrome, Word, VS Code, un jeu…). Pas de compte, pas d'abonnement, et ta voix ne
+quitte jamais ton ordinateur.
 
-## Télécharger
+### [⬇ Télécharger Plume pour Windows](https://github.com/Doxteur/Plume/releases/latest)
 
-**[Plume_1.0.0_x64-setup.exe](https://github.com/Doxteur/Plume/raw/main/Plume_1.0.0_x64-setup.exe)** (16 Mo)
+Dernière version : **1.1.0** · [Plume_1.1.0_x64-setup.exe](https://github.com/Doxteur/Plume/releases/download/v1.1.0/Plume_1.1.0_x64-setup.exe) (16 Mo) ·
+[toutes les versions](https://github.com/Doxteur/Plume/releases)
 
-## Installer
+---
 
-1. Lance l'installeur. Pas besoin d'être administrateur.
+## Installation
+
+1. Lance l'installeur. Pas besoin de droits administrateur.
 2. Windows peut afficher « Windows a protégé votre ordinateur » : l'application n'est pas signée.
    Clique sur **Informations complémentaires**, puis **Exécuter quand même**.
-3. Au premier lancement, Plume installe son moteur de transcription puis télécharge le modèle de voix
-   (quelques minutes, connexion internet nécessaire). Ensuite, tout fonctionne hors ligne.
+3. Au premier lancement, Plume installe son moteur de transcription puis télécharge le modèle de voix.
+   Compte quelques minutes, avec une connexion internet. Ensuite, tout fonctionne hors ligne.
 
-## Utiliser
+Pour mettre à jour, installe la nouvelle version par-dessus l'ancienne : tes réglages sont conservés.
 
-- **Ctrl droit** (par défaut) : maintiens, parle, relâche. Le texte est collé à l'endroit du curseur.
-- Une petite icône apparaît à côté du texte pendant la dictée.
-- Réglages : touche de dictée (touche du clavier ou bouton de souris), deuxième touche pour **Entrée**,
-  mode maintenir / basculer, langue, micro, lancement avec Windows.
-- Fermer la fenêtre la cache : Plume reste dans la zone de notification, près de l'horloge.
-  Clic droit sur l'icône → **Quitter** pour l'arrêter.
-- Expérimental : dicter au regard avec la webcam.
+## Utilisation
 
-## Configuration
+| Action | Par défaut |
+| --- | --- |
+| Dicter | Maintenir **Ctrl droit**, parler, relâcher |
+| Envoyer (Entrée) | Deuxième touche au choix, par exemple un bouton de souris |
+| Ouvrir Plume | Icône près de l'horloge |
+| Quitter | Clic droit sur l'icône → **Quitter** |
 
-- Windows 10 ou 11, 64 bits
-- Environ 2 Go d'espace disque (moteur + modèles de voix)
-- Pas de carte graphique nécessaire : tout tourne sur le processeur
+- Une petite icône apparaît à côté du texte pendant que tu parles.
+- Fermer la fenêtre ne quitte pas Plume : il reste prêt dans la zone de notification.
+- La dernière dictée et l'historique sont toujours consultables dans l'application.
+
+## Réglages
+
+- **Touche de dictée** : n'importe quelle touche du clavier, ou le clic molette / les boutons latéraux
+  de la souris.
+- **Touche Entrée** : envoie le message juste après la dictée. Le reste du temps, le bouton garde son rôle
+  normal.
+- **Mode** : maintenir pour parler, ou appuyer une fois pour démarrer et une fois pour arrêter.
+- **Langue** : imposée, ou détection automatique.
+- **Calcul** : CPU ou GPU (voir plus bas).
+- **Micro**, sons de début et de fin, indicateur au curseur ou en bas de l'écran, thème clair ou sombre,
+  lancement avec Windows.
+
+## Mode GPU (cartes NVIDIA)
+
+Par défaut, Plume tourne sur le processeur et marche sur tous les PC. Avec une carte graphique NVIDIA,
+le mode **GPU** transcrit environ 4 fois plus vite les longues dictées.
+
+- Les phrases courtes restent sur le processeur, elles y sont déjà instantanées.
+- Le modèle se charge sur la carte graphique pendant que tu parles, et la libère après 5 minutes sans
+  dictée.
+- Il demande environ 6 Go de téléchargement en plus, et jusqu'à 6 Go de mémoire vidéo pendant une longue
+  dictée.
 
 ## Langues
 
 Français, anglais, espagnol, allemand, italien, portugais, néerlandais, polonais, ukrainien, russe,
 ou détection automatique.
+
+## Configuration requise
+
+- Windows 10 ou 11, 64 bits
+- Environ 2 Go d'espace disque (8 Go avec le mode GPU)
+- Une connexion internet au premier lancement uniquement
+
+## Confidentialité
+
+La transcription utilise les modèles NVIDIA Canary 1B v2 et Parakeet v3, exécutés en local. Aucun son ni
+aucun texte n'est envoyé sur internet. Le seul accès réseau sert à télécharger le moteur et les modèles
+la première fois.
+
+## En cas de problème
+
+- **Plume ne démarre pas, ou l'installation échoue** : vérifie ta connexion, puis clique sur
+  **Réessayer** dans l'écran d'installation.
+- **Le texte ne s'écrit pas** : certaines applications lancées en administrateur refusent le collage
+  venant d'une application normale.
+- **Journaux** : `%APPDATA%\Plume\engine.log` (moteur) et `%APPDATA%\Plume\setup.log` (installation).
 
 ## Désinstaller
 
