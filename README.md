@@ -8,7 +8,7 @@ quitte jamais ton ordinateur.
 
 ### [⬇ Télécharger Plume pour Windows](https://github.com/Doxteur/Plume/releases/latest)
 
-Dernière version : **1.2.0** · [Plume_1.2.0_x64-setup.exe](https://github.com/Doxteur/Plume/releases/download/v1.2.0/Plume_1.2.0_x64-setup.exe) (16 Mo) ·
+Dernière version : **1.2.1** · [Plume_1.2.1_x64-setup.exe](https://github.com/Doxteur/Plume/releases/download/v1.2.1/Plume_1.2.1_x64-setup.exe) (16 Mo) ·
 [toutes les versions](https://github.com/Doxteur/Plume/releases)
 
 ---
